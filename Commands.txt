@@ -1,0 +1,40 @@
+# ==========================================
+# TechNova Solutions - Task 3: Permissions & Access Control
+# ==========================================
+
+# 1. Initial & Current Permissions Inspection
+ls -laR technova
+
+# 2. Change Group Ownership (chgrp)
+sudo chgrp -R it technova/IT
+sudo chgrp -R hr technova/HR
+sudo chgrp -R finance technova/Finance
+sudo chgrp -R marketing technova/Marketing
+ls -l technova
+
+# 3. Change User Ownership (chown)
+cd technova
+sudo chown -R ahmed IT
+sudo chown -R sara HR
+sudo chown -R mona Finance
+sudo chown -R nada Marketing
+ls -l
+
+# 4. Set Restrictive Permissions (chmod 770)
+sudo chmod -R 770 HR
+sudo chmod -R 770 IT
+sudo chmod -R 770 Finance
+sudo chmod -R 770 Marketing
+ls -l
+
+# 5. Practical Testing (Authorized vs Unauthorized Access)
+sudo passwd sara
+su - sara
+cd technova
+cd HR
+ls
+echo "sama saeed" > employees.txt
+cat employees.txt
+cd ..
+cd IT
+exit
