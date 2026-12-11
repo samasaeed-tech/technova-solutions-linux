@@ -1,0 +1,23 @@
+#!/bin/bash
+# E. System Monitoring - Commands Executed
+# Project: TechNova Solutions (Ubuntu Linux - GitHub Codespaces)
+
+# 1. System Information and Logged-in Users
+uname -a
+uptime
+whoami
+who
+
+# 2. Monitor Running Processes
+ps aux | head -n 15
+pgrep -a bash
+
+# 3. Check Disk Space and Directory Usage
+df -h
+sudo du -sh technova/*
+sudo du -sh /workspaces/technova-solutions-linux/* 2>/dev/null | sort -hr | head -n 10
+
+# 4. Inspect System Resources
+free -h
+nproc
+lscpu | head -n 15
