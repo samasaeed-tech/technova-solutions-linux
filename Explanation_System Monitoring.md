@@ -3,7 +3,8 @@
 ---
 
 ## 1. عرض معلومات النظام والمستخدمين المسجلين
-**لقطة الشاشة المرفقة:** `Monitoring screenshots/01_system_info_and_users.jpg`
+
+![System Info and Users](Monitoring%20screenshots/01_system_info_and_users.jpg)
 
 ### الأوامر المستخدمة:
 ```bash
@@ -24,7 +25,8 @@ who
 ---
 
 ## 2. مراقبة العمليات الجارية (Monitor Running Processes)
-**لقطة الشاشة المرفقة:** `Monitoring screenshots/02_running_processes.jpg`
+
+![Running Processes](Monitoring%20screenshots/02_running_processes.jpg)
 
 ### الأوامر المستخدمة:
 ```bash
@@ -41,7 +43,8 @@ pgrep -a bash
 ---
 
 ## 3. فحص مساحة القرص واستخدام المجلدات (Disk Space & Directory Usage)
-**لقطات الشاشة المرفقة:** `Monitoring screenshots/03_disk_and_directory_usage.jpg` و `Monitoring screenshots/04_system_resources.jpg`
+
+![Disk and Directory Usage](Monitoring%20screenshots/03_disk_and_directory_usage.jpg)
 
 ### الأوامر المستخدمة:
 ```bash
@@ -58,7 +61,8 @@ sudo du -sh /workspaces/technova-solutions-linux/* 2>/dev/null | sort -hr | head
 ---
 
 ## 4. فحص موارد النظام (Inspect System Resources)
-**لقطة الشاشة المرفقة:** `Monitoring screenshots/04_system_resources.jpg`
+
+![System Resources](Monitoring%20screenshots/04_system_resources.jpg)
 
 ### الأوامر المستخدمة:
 ```bash
